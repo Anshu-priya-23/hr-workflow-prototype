@@ -5,7 +5,7 @@
 2. Run `npm run dev`
 
 ## Architecture & Design Decisions
-Given the strict time constraints (built in < 3 hours), I prioritized **functional state management and core logic** over a highly granular component tree or pixel-perfect styling.
+I prioritized **functional state management and core logic** over a highly granular component tree or pixel-perfect styling.
 
 * **Canvas & Nodes:** I utilized a unified component approach for React Flow nodes, driving the UI and data purely through state updates (`node.data`). While a production app would split these into separate custom node components (`StartNode.jsx`, `TaskNode.jsx`, etc.), this centralized approach allowed for rapid prototyping of the unified data flow.
 * **State Management:** I opted for React's localized state (`useState`, `useCallback`) alongside React Flow's native hooks (`useNodesState`, `useEdgesState`). Given the scope, introducing Redux or Zustand would have been premature optimization.
